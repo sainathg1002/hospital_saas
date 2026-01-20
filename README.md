@@ -1,4 +1,5 @@
 ## Hospital management SAAS Platform  ##
+this platform is the admin used ui 
 
 # React + Vite
 
